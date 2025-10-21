@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+    -->
+    <link rel="stylesheet" href="./assets/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Hello Boostrap</h1>
+    <div class="container">
+        <h1>accordion</h1>
+        <p>este componente es una coleccion de botones que se pueden abrir y cerrar</p>
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Accordion Item #1
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>This is the first item’s accordion body.</strong> It is shown by default, until the
+                        collapse plugin adds the appropriate classes that we use to style each element. These classes
+                        control the overall appearance, as well as the showing and hiding via CSS transitions. You can
+                        modify any of this with custom CSS or overriding our default variables. It’s also worth noting
+                        that just about any HTML can go within the <code>.accordion-body</code>, though the transition
+                        does limit overflow.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Accordion Item #2
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the
+                        collapse plugin adds the appropriate classes that we use to style each element. These classes
+                        control the overall appearance, as well as the showing and hiding via CSS transitions. You can
+                        modify any of this with custom CSS or overriding our default variables. It’s also worth noting
+                        that just about any HTML can go within the <code>.accordion-body</code>, though the transition
+                        does limit overflow.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Accordion Item #3
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the
+                        collapse plugin adds the appropriate classes that we use to style each element. These classes
+                        control the overall appearance, as well as the showing and hiding via CSS transitions. You can
+                        modify any of this with custom CSS or overriding our default variables. It’s also worth noting
+                        that just about any HTML can go within the <code>.accordion-body</code>, though the transition
+                        does limit overflow.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h1>alert</h1>
+        <p>este comonente sirve para proporcionar mensajes de retroalimentación contextual para
+            acciones típicas del usuario con un puñado de mensajes de alerta disponibles y flexibles.</p>
+        <div class="alert alert-primary" role="alert">
+            A simple primary alert—check it out!
+        </div>
+        <div class="alert alert-secondary" role="alert">
+            A simple secondary alert—check it out!
+        </div>
+        <div class="alert alert-success" role="alert">
+            A simple success alert—check it out!
+        </div>
+        <div class="alert alert-danger" role="alert">
+            A simple danger alert—check it out!
+        </div>
+        <div class="alert alert-warning" role="alert">
+            A simple warning alert—check it out!
+        </div>
+        <div class="alert alert-info" role="alert">
+            A simple info alert—check it out!
+        </div>
+        <div class="alert alert-light" role="alert">
+            A simple light alert—check it out!
+        </div>
+        <div class="alert alert-dark" role="alert">
+            A simple dark alert—check it out!
+        </div>
+    </div>
+    <div class="container">
+        <h1>insignia</h1>
+        <p>Las insignias se escalan para ajustarse al tamaño del elemento principal
+            inmediato mediante el uso de tamaños de fuente y emunidades relativos. </p>
+        <h1>Example heading <span class="badge text-bg-secondary">New</span></h1>
+        <h2>Example heading <span class="badge text-bg-secondary">New</span></h2>
+        <h3>Example heading <span class="badge text-bg-secondary">New</span></h3>
+        <h4>Example heading <span class="badge text-bg-secondary">New</span></h4>
+        <h5>Example heading <span class="badge text-bg-secondary">New</span></h5>
+        <h6>Example heading <span class="badge text-bg-secondary">New</span></h6>
+
+    </div>
+
+    <div class="container">
+        <h1>migaja de pan</h1>
+        <p>esta sirve para hacer una lista ordenada o desordenada con elementos enlazados
+            para crear una ruta de navegación con un estilo minimalista.</p>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item active" aria-current="page">Home</li>
+            </ol>
+        </nav>
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Library</li>
+            </ol>
+        </nav>
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item"><a href="#">Library</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Data</li>
+            </ol>
+        </nav>
+    </div>
+    <div class="container">
+        <h1>botones</h1>
+        <p>este componente es una coleccion de botones que se pueden abrir y cerrar</p>
+        <button type="button" class="btn btn-warning">Warning</button>
+    </div>
+    <div class="container">
+        <h1>Grupo de botones</h1>
+        <p>este sirve para agrupar una serie de botones en una sola línea o apílarlos en una columna vertical.</p>
+        <div class="btn-group" role="group" aria-label="Basic example">
+            <button type="button" class="btn btn-primary">Left</button>
+            <button type="button" class="btn btn-primary">Middle</button>
+            <button type="button" class="btn btn-primary">Right</button>
+
+        </div>
+
+        <div class="container">
+            <h1>Tarjetas</h1>
+            <p>este sirve para crear la menor cantidad posible de marcado y estilos,</p>
+            <div class="card" style="width: 18rem;">
+                <img src="..." class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Card title</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                        the card’s content.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+
+            <div class="container">
+                <h1>Carrusel</h1>
+                <p>es un componente de presentación de diapositivas para recorrer elementos (imágenes o diapositivas
+                    de texto) como un carrusel.</p>
+                <div id="carouselExample" class="carousel slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="..." class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="..." class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="..." class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <div class="container">
+                <h1>Botón de cerrar</h1>
+                <p>este sirve para crear botón de cierre genérico para descartar contenido como modales y alertas.</p>
+                <button type="button" class="btn-close" aria-label="Close"></button>
+            </div>
+
+            <div class="container">
+                <h1>Colapsar</h1>
+                <p>este sirve para contraer se usa para mostrar y ocultar contenido.</p>
+                <p class="d-inline-flex gap-1">
+                    <a class="btn btn-primary" data-bs-toggle="collapse" href="#collapseExample" role="button"
+                        aria-expanded="false" aria-controls="collapseExample">
+                        Link with href
+                    </a>
+                    <button class="btn btn-primary" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                        Button with data-bs-target
+                    </button>
+                </p>
+                <div class="collapse" id="collapseExample">
+                    <div class="card card-body">
+                        Some placeholder content for the collapse component. This panel is hidden by default but
+                        revealed when the user activates the relevant trigger.
+                    </div>
+                </div>
+
+            </div>
+            <div class="container">
+                <h1>Menús desplegables</h1>
+                <p>este sirve para alternar las superposiciones contextuales para mostrar listas de enlaces y más con el
+                    complemento desplegable Bootstrap.</p>
+                <div class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Dropdown button
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="container">
+                <h1>Grupo de listas</h1>
+                <p>este sirve para una lista desordenada con elementos y las clases correspondientes</p>
+                <ul class="list-group">
+                    <li class="list-group-item">An item</li>
+                    <li class="list-group-item">A second item</li>
+                    <li class="list-group-item">A third item</li>
+                    <li class="list-group-item">A fourth item</li>
+                    <li class="list-group-item">And a fifth one</li>
+                </ul>
+            </div>
+            <div class="container">
+                <h1>Modal</h1>
+                <p>este sirve para agregar cuadros de diálogo a su sitio para cajas de luz</p>
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Launch demo modal
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                ...
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn btn-primary">Save changes</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <h1>Barra de navegación</h1>
+                <p>este sirve para la potente y responsiva barra de navegación de Bootstrap.</p>
+                <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#">Navbar</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Link</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        Dropdown
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                                </li>
+                            </ul>
+                            <form class="d-flex" role="search">
+                                <input class="form-control me-2" type="search" placeholder="Search"
+                                    aria-label="Search" />
+                                <button class="btn btn-outline-success" type="submit">Search</button>
+                            </form>
+                        </div>
+                    </div>
+                </nav>
+                <div class="container">
+                    <h1>Navegaciones y pestañas</h1>
+                    <p>este sirve para la documentación y ejemplos sobre cómo utilizar los componentes de navegación
+                        incluidos en Bootstrap.</p>
+                    <ul class="nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Active</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Link</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Link</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="container">
+                    <h1>Fuera de lienzo</h1>
+                    <p>este sirve para crear barras laterales ocultas en su proyecto para navegación, carritos de compra
+                        y más con unas pocas clases y nuestro complemento de JavaScript.</p>
+                    <div class="offcanvas offcanvas-start show" tabindex="-1" id="offcanvas"
+                        aria-labelledby="offcanvasLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title" id="offcanvasLabel">Offcanvas</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            Content for the offcanvas goes here. You can place just about any Bootstrap component or
+                            custom elements here.
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <h1>Paginación</h1>
+                    <p>este sirve para utilizar un gran bloque de enlaces conectados para nuestra paginación, lo que
+                        facilita su escalabilidad y hace que los enlaces sean difíciles de perder de vista, a la vez que
+                        ofrecemos amplias áreas de acceso.</p>
+                    <nav aria-label="Page navigation example">
+                        <ul class="pagination">
+                            <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+                            <li class="page-item"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="container">
+                    <h1>Marcadores de posición</h1>
+                    <p>este sirve para mejorar la experiencia de tu aplicación.</p>
+                    <div class="card">
+                        <img src="..." class="card-img-top" alt="...">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+
+                    <div class="card" aria-hidden="true">
+                        <img src="..." class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title placeholder-glow">
+                                <span class="placeholder col-6"></span>
+                            </h5>
+                            <p class="card-text placeholder-glow">
+                                <span class="placeholder col-7"></span>
+                                <span class="placeholder col-4"></span>
+                                <span class="placeholder col-4"></span>
+                                <span class="placeholder col-6"></span>
+                                <span class="placeholder col-8"></span>
+                            </p>
+                            <a class="btn btn-primary disabled placeholder col-6" aria-disabled="true"></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <h1>Popovers</h1>
+                    <p>este sirve para la documentación y ejemplos para agregar ventanas emergentes de Bootstrap, como
+                        las que se encuentran en iOS, a cualquier elemento de su sitio.</p>
+                    <button type="button" class="btn btn-secondary" data-bs-container="body" data-bs-toggle="popover"
+                        data-bs-placement="top" data-bs-content="Top popover">
+                        Popover on top
+                    </button>
+                    <button type="button" class="btn btn-secondary" data-bs-container="body" data-bs-toggle="popover"
+                        data-bs-placement="right" data-bs-content="Right popover">
+                        Popover on right
+                    </button>
+                    <button type="button" class="btn btn-secondary" data-bs-container="body" data-bs-toggle="popover"
+                        data-bs-placement="bottom" data-bs-content="Bottom popover">
+                        Popover on bottom
+                    </button>
+                    <button type="button" class="btn btn-secondary" data-bs-container="body" data-bs-toggle="popover"
+                        data-bs-placement="left" data-bs-content="Left popover">
+                        Popover on left
+                    </button>
+                </div>
+                <div class="container">
+                    <h1>Progreso</h1>
+                    <p>este sirve para la documentación y ejemplos para el uso de barras de progreso personalizadas de
+                        Bootstrap con soporte para barras apiladas, fondos animados y etiquetas de texto.</p>
+                    <div class="progress" role="progressbar" aria-label="Example with label" aria-valuenow="25"
+                        aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 25%">25%</div>
+                    </div>
+                </div>
+                <div class="container">
+                    <h1>Scrollspy</h1>
+                    <p>este sirve para actualizar automáticamente los componentes de navegación o grupo de listas de
+                        Bootstrap según la posición de desplazamiento para indicar qué enlace está activo actualmente en
+                        la ventana gráfica.</p>
+                    <nav id="navbar-example2" class="navbar bg-body-tertiary px-3 mb-3">
+                        <a class="navbar-brand" href="#">Navbar</a>
+                        <ul class="nav nav-pills">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#scrollspyHeading1">First</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#scrollspyHeading2">Second</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
+                                    aria-expanded="false">Dropdown</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#scrollspyHeading3">Third</a></li>
+                                    <li><a class="dropdown-item" href="#scrollspyHeading4">Fourth</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#scrollspyHeading5">Fifth</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%"
+                        data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary p-3 rounded-2"
+                        tabindex="0">
+                        <h4 id="scrollspyHeading1">First heading</h4>
+                        <p>...</p>
+                        <h4 id="scrollspyHeading2">Second heading</h4>
+                        <p>...</p>
+                        <h4 id="scrollspyHeading3">Third heading</h4>
+                        <p>...</p>
+                        <h4 id="scrollspyHeading4">Fourth heading</h4>
+                        <p>...</p>
+                        <h4 id="scrollspyHeading5">Fifth heading</h4>
+                        <p>...</p>
+                    </div>
+                </div>
+                <div class="container">
+                    <h1>Hilanderos</h1>
+                    <p>este sirve para indicar el estado de carga de un componente o página con spinners de Bootstrap,
+                        creado completamente con HTML, CSS y sin JavaScript.</p>
+                    <div class="spinner-border" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                </div>
+                <div class="container">
+                    <h1>Tostadas</h1>
+                    <p>este sirve para las notificaciones push a tus visitantes con un brindis, un mensaje de alerta
+                        liviano y fácilmente personalizable.</p>
+                    <button type="button" class="btn btn-primary" id="liveToastBtn">Show live toast</button>
+
+                    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+                        <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                            <div class="toast-header">
+                                <img src="..." class="rounded me-2" alt="...">
+                                <strong class="me-auto">Bootstrap</strong>
+                                <small>11 mins ago</small>
+                                <button type="button" class="btn-close" data-bs-dismiss="toast"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="toast-body">
+                                Hello, world! This is a toast message.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="container">
+                    <h1>Información sobre herramientas</h1>
+                    <p>este sirve para la documentación y ejemplos para agregar información sobre herramientas de
+                        Bootstrap personalizada con CSS y JavaScript usando CSS3 para animaciones y atributos data-bs
+                        para el almacenamiento de títulos locales.</p>
+                    <p class="muted">Placeholder text to demonstrate some <a href="#" data-bs-toggle="tooltip"
+                            data-bs-title="Default tooltip">inline links</a> with tooltips. This is now just filler, no
+                        killer. Content placed here just to mimic the presence of <a href="#" data-bs-toggle="tooltip"
+                            data-bs-title="Another tooltip">real text</a>. And all that just to give you an idea of how
+                        tooltips would look when used in real-world situations. So hopefully you’ve now seen how <a
+                            href="#" data-bs-toggle="tooltip" data-bs-title="Another one here too">these tooltips on
+                            links</a> can work in practice, once you use them on <a href="#" data-bs-toggle="tooltip"
+                            data-bs-title="The last tip!">your own</a> site or project.</p>
+
+
+                </div>
+
+                <script src="./assets/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+                <!---
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+ crossorigin="anonymous"></script> 
+ -->
+</body>
+
+</html>
